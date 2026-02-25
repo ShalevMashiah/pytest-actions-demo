@@ -4,4 +4,4 @@ def add(a: int, b: int) -> int:
 def div(a: int, b: int) -> float:
     if b == 0:
         raise ValueError("b must not be zero")
-    return a / b
+    return a / b# change
